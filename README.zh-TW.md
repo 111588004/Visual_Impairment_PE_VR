@@ -1,6 +1,8 @@
 <p align="center"><a href="README.md">English</a> | <b>繁體中文</b></p>
 
-<h1 align="center">Visual_Impairment_PE_VR</h1>
+<h1 align="center">低視力 VR 模擬</h1>
+
+<p align="center"><sub><code>Visual_Impairment_PE_VR</code></sub></p>
 
 <p align="center">以 Unity(URP)開發的低視力 VR/AR 模擬專案，在沉浸式場景中模擬不同的低視力狀況，用於感知與無障礙研究。</p>
 
@@ -17,7 +19,7 @@
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=r-3hTQyr6_w">
-    <img src="https://img.youtube.com/vi/r-3hTQyr6_w/hqdefault.jpg" alt="低視力 VR 模擬：視覺條件與環境參數（YouTube）" width="60%">
+    <img src="docs/images/demo-video-cover.jpg" alt="低視力 VR 模擬：視覺條件與環境參數（YouTube）" width="100%">
   </a>
   <br>
   <a href="https://www.youtube.com/watch?v=r-3hTQyr6_w">▶ 在 YouTube 觀看</a>

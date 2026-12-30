@@ -1,6 +1,8 @@
 <p align="center"><b>English</b> | <a href="README.zh-TW.md">繁體中文</a></p>
 
-<h1 align="center">Visual_Impairment_PE_VR</h1>
+<h1 align="center">Low Vision VR Simulation</h1>
+
+<p align="center"><sub><code>Visual_Impairment_PE_VR</code></sub></p>
 
 <p align="center">VR/AR visual impairment simulation project built in Unity (URP). Simulates various visual impairment conditions in immersive scenarios for perception/accessibility research.</p>
 
@@ -17,7 +19,7 @@
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=r-3hTQyr6_w">
-    <img src="https://img.youtube.com/vi/r-3hTQyr6_w/hqdefault.jpg" alt="Virtual Reality Visual Impairments Simulation - Visual Condition & Environmental Parameters (YouTube)" width="60%">
+    <img src="docs/images/demo-video-cover.jpg" alt="Virtual Reality Visual Impairments Simulation - Visual Condition & Environmental Parameters (YouTube)" width="100%">
   </a>
   <br>
   <a href="https://www.youtube.com/watch?v=r-3hTQyr6_w">▶ Watch on YouTube</a>
