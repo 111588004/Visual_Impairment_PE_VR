@@ -5,10 +5,10 @@
 <p align="center">Accompanying paper: <em>Simulating residual vision in virtual reality: A perception-based accessibility evaluation framework</em> (ICASI 2026; proceedings forthcoming).</p>
 
 <p align="center">
-  <a href="https://low-vision-vr-empathy.vercel.app"><img src="docs/images/buttons/website.svg" alt="Project website" height="40"></a>
-  <a href="https://www.youtube.com/watch?v=r-3hTQyr6_w"><img src="docs/images/buttons/demo-video.svg" alt="Demo video" height="40"></a>
-  <a href="#getting-started"><img src="docs/images/buttons/getting-started.svg" alt="Getting started" height="40"></a>
-  <a href="#citation"><img src="docs/images/buttons/cite.svg" alt="Cite" height="40"></a>
+  <a href="https://low-vision-vr-empathy.vercel.app"><img src="docs/images/buttons/website.svg" alt="Project website" height="36"></a>
+  <a href="https://www.youtube.com/watch?v=r-3hTQyr6_w"><img src="docs/images/buttons/demo-video.svg" alt="Demo video" height="36"></a>
+  <a href="#getting-started"><img src="docs/images/buttons/getting-started.svg" alt="Getting started" height="36"></a>
+  <a href="#citation"><img src="docs/images/buttons/cite.svg" alt="Cite" height="36"></a>
 </p>
 
 ## Demo video
