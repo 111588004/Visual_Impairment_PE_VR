@@ -1,3 +1,5 @@
+<p align="center"><b>English</b> | <a href="README.zh-TW.md">繁體中文</a></p>
+
 <h1 align="center">Visual_Impairment_PE_VR</h1>
 
 <p align="center">VR/AR visual impairment simulation project built in Unity (URP). Simulates various visual impairment conditions in immersive scenarios for perception/accessibility research.</p>
