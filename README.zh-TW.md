@@ -15,6 +15,12 @@
   <a href="#引用"><img src="docs/images/buttons/cite.zh-TW.svg" alt="引用" height="36"></a>
 </p>
 
+<p align="center">
+  <img src="docs/images/fig-hero-pcvr-headset-setup.png" alt="戴 VR 頭盔的人用控制器調整滑桿，另一人在旁看電腦；左上是頭盔內的樓梯畫面" width="100%">
+  <br>
+  <sub>示範照片：由研究人員示範，不是受測者。</sub>
+</p>
+
 ## 示範影片
 
 <p align="center">

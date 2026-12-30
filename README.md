@@ -15,6 +15,12 @@
   <a href="#citation"><img src="docs/images/buttons/cite.svg" alt="Cite" height="36"></a>
 </p>
 
+<p align="center">
+  <img src="docs/images/fig-hero-pcvr-headset-setup.png" alt="A person wearing a VR headset adjusts a slider with a controller while another watches the computer; inset shows the in-headset stairway view" width="100%">
+  <br>
+  <sub>Illustrative photo: researchers demonstrating the setup (not study participants).</sub>
+</p>
+
 ## Demo video
 
 <p align="center">
