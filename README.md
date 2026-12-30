@@ -2,7 +2,14 @@
 
 <p align="center">VR/AR visual impairment simulation project built in Unity (URP). Simulates various visual impairment conditions in immersive scenarios for perception/accessibility research.</p>
 
-<p align="center">Accompanying paper: <em>Simulating residual vision in virtual reality: A perception-based accessibility evaluation framework</em> (ICASI 2026; proceedings forthcoming) — see <a href="#citation">Citation</a>.</p>
+<p align="center">Accompanying paper: <em>Simulating residual vision in virtual reality: A perception-based accessibility evaluation framework</em> (ICASI 2026; proceedings forthcoming).</p>
+
+<p align="center">
+  <a href="https://low-vision-vr-empathy.vercel.app"><img src="docs/images/buttons/website.svg" alt="Project website" height="40"></a>
+  <a href="https://www.youtube.com/watch?v=r-3hTQyr6_w"><img src="docs/images/buttons/demo-video.svg" alt="Demo video" height="40"></a>
+  <a href="#getting-started"><img src="docs/images/buttons/getting-started.svg" alt="Getting started" height="40"></a>
+  <a href="#citation"><img src="docs/images/buttons/cite.svg" alt="Cite" height="40"></a>
+</p>
 
 ## Demo video
 
